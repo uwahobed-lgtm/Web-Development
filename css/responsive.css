@@ -1,0 +1,58 @@
+/* ==========================================================================
+   Worknova Consults Ltd — Responsive Stylesheet
+   ========================================================================== */
+
+@media (max-width: 1199.98px) {
+  .section { padding: 80px 0; }
+  .hero { min-height: auto; padding-top: 140px; padding-bottom: 80px; }
+  .hero-media { margin-top: 60px; }
+}
+
+@media (max-width: 991.98px) {
+  .site-header .navbar-collapse {
+    background: #fff;
+    border-radius: var(--radius-md);
+    padding: 20px;
+    margin-top: 14px;
+    box-shadow: var(--shadow-md);
+  }
+  .site-header .navbar-nav .nav-link { color: var(--color-dark) !important; }
+  .site-header .navbar-nav .nav-link:hover, .site-header .navbar-nav .nav-link.active { background: rgba(11,94,215,0.08); }
+  .site-header .btn-primary-brand { display: inline-block; margin-top: 10px; }
+
+  .section { padding: 64px 0; }
+  .section-header { margin-bottom: 40px; }
+  .pricing-card.featured { transform: scale(1); margin-top: 20px; }
+  .hero-stats { gap: 26px; }
+  .cta-banner { padding: 50px 26px; }
+  .process-line { display: none; }
+  .contact-form-wrap { padding: 30px; }
+}
+
+@media (max-width: 767.98px) {
+  .section { padding: 50px 0; }
+  .hero { text-align: center; }
+  .hero p.hero-lead { margin-left: auto; margin-right: auto; }
+  .hero-stats { justify-content: center; }
+  .hero-media { display: none; }
+  .page-banner { padding: 150px 0 60px; text-align: center; }
+  .page-banner .breadcrumb-nav { justify-content: center; display: flex; }
+  .service-card, .feature-card { padding: 30px 22px; }
+  .cta-banner h2 { font-size: 1.6rem; }
+  .newsletter-form input { padding: 14px 100px 14px 16px; }
+  .newsletter-form button { padding: 0 16px; font-size: 0.85rem; }
+  .compare-table { font-size: 0.82rem; }
+  .compare-table th, .compare-table td { padding: 12px 10px; }
+}
+
+@media (max-width: 575.98px) {
+  .container-boxed { padding: 0 16px; }
+  .hero h1 { font-size: 2rem; }
+  .section-title { font-size: 1.6rem; }
+  .stat-box .counter { font-size: 2.2rem; }
+  .contact-info-card { flex-direction: column; text-align: center; align-items: center; }
+  .footer-contact li { flex-direction: column; align-items: center; text-align: center; }
+  .site-footer { text-align: center; }
+  .footer-links, .cat-list { text-align: left; }
+  .social-icons { justify-content: center; }
+}

@@ -1,0 +1,65 @@
+/* ==========================================================================
+   Worknova Consults Ltd — Animation Stylesheet
+   ========================================================================== */
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes fadeInLeft {
+  from { opacity: 0; transform: translateX(-40px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+@keyframes fadeInRight {
+  from { opacity: 0; transform: translateX(40px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+@keyframes pulseGlow {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(11,94,215,0.35); }
+  50% { box-shadow: 0 0 0 14px rgba(11,94,215,0); }
+}
+@keyframes bounceArrow {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(8px); }
+}
+
+.reveal { opacity: 0; }
+.reveal.animate { animation-duration: 0.8s; animation-fill-mode: both; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); }
+.reveal.animate.up { animation-name: fadeInUp; }
+.reveal.animate.fade { animation-name: fadeIn; }
+.reveal.animate.left { animation-name: fadeInLeft; }
+.reveal.animate.right { animation-name: fadeInRight; }
+.reveal.animate.scale { animation-name: scaleIn; }
+
+.reveal[data-delay="1"] { animation-delay: 0.1s !important; }
+.reveal[data-delay="2"] { animation-delay: 0.2s !important; }
+.reveal[data-delay="3"] { animation-delay: 0.3s !important; }
+.reveal[data-delay="4"] { animation-delay: 0.4s !important; }
+.reveal[data-delay="5"] { animation-delay: 0.5s !important; }
+.reveal[data-delay="6"] { animation-delay: 0.6s !important; }
+
+.pulse-badge { animation: pulseGlow 2.4s infinite; }
+
+.scroll-indicator i { animation: bounceArrow 1.6s infinite; }
+
+/* Hover lift for generic elements */
+.hover-lift { transition: transform 0.35s ease, box-shadow 0.35s ease; }
+.hover-lift:hover { transform: translateY(-8px); }
+
+/* Accessibility: reduce motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

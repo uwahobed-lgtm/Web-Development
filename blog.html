@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog | Web Design &amp; Digital Marketing Insights — Worknova Consults Ltd</title>
+<meta name="description" content="Read the latest articles from Worknova Consults Ltd on website design, SEO, WordPress, e-commerce and digital marketing for Nigerian businesses.">
+<link rel="canonical" href="https://www.worknovaconsults.com/blog.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Blog | Worknova Consults Ltd">
+<meta property="og:description" content="Insights on website design, SEO and digital growth for Nigerian businesses.">
+<meta property="og:image" content="https://www.worknovaconsults.com/images/og-cover.jpg">
+<meta property="og:url" content="https://www.worknovaconsults.com/blog.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="icons/favicon.svg">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="icons/favicon.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+<link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+<div class="page-loader"><div class="loader-spinner"></div></div>
+
+<header class="site-header">
+  <div class="container-boxed">
+    <nav class="navbar navbar-expand-lg p-0">
+      <a class="brand-logo" href="index.html"><span class="logo-mark">W</span><span class="logo-text">Worknova<span> Consults</span></span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+        <ul class="navbar-nav align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html#process">Process</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#testimonials">Testimonials</a></li>
+          <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+          <li class="nav-item"><a class="nav-link active" href="blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-3"><a class="btn btn-primary-brand btn-ripple" href="contact.html">Get Started</a></li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<section class="page-banner">
+  <div class="container-boxed">
+    <span class="hero-badge reveal up"><i class="fa-solid fa-newspaper"></i> Our Blog</span>
+    <h1 class="reveal up" data-delay="1">Insights &amp; Resources</h1>
+    <nav class="breadcrumb-nav reveal up" data-delay="2"><a href="index.html">Home</a><span class="sep">/</span><span class="current">Blog</span></nav>
+  </div>
+</section>
+
+<!-- Featured Article -->
+<section class="section pb-0">
+  <div class="container-boxed">
+    <div class="card-elevated overflow-hidden reveal up">
+      <div class="row g-0 align-items-stretch">
+        <div class="col-lg-6">
+          <img src="https://picsum.photos/seed/worknova-blog-featured/800/560" alt="Why every Nigerian business needs a professional website" class="w-100 h-100" style="object-fit:cover;min-height:320px;" loading="lazy">
+        </div>
+        <div class="col-lg-6 p-4 p-lg-5 d-flex flex-column justify-content-center">
+          <span class="badge-soft mb-3" style="width:fit-content;">Business Tips</span>
+          <h2 class="mb-3">Why Every Nigerian Business Needs a Professional Website in 2026</h2>
+          <p class="text-muted mb-4">In today's digital-first economy, a professional website is no longer optional — it's the foundation of credibility, customer trust and business growth. Here's why your business can't afford to skip it.</p>
+          <div class="blog-meta mb-4"><span><i class="fa-regular fa-calendar"></i> July 10, 2026</span><span><i class="fa-regular fa-user"></i> Worknova Team</span></div>
+          <a href="blog/why-every-business-needs-a-website.html" class="btn btn-primary-brand btn-ripple" style="width:fit-content;">Read Full Article</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container-boxed">
+    <div class="row g-5">
+      <div class="col-lg-8">
+        <div class="row g-4" id="blogGrid"></div>
+        <nav class="mt-5 reveal up" aria-label="Blog pagination">
+          <ul class="pagination pagination-brand justify-content-center" id="blogPagination"></ul>
+        </nav>
+      </div>
+
+      <div class="col-lg-4">
+        <div class="sidebar-widget reveal up">
+          <h6>Search Articles</h6>
+          <div class="search-box">
+            <input type="text" id="blogSearchInput" placeholder="Search articles...">
+            <button type="button" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+          </div>
+        </div>
+
+        <div class="sidebar-widget reveal up">
+          <h6>Categories</h6>
+          <ul class="cat-list">
+            <li><a href="#">Web Design</a><span>6</span></li>
+            <li><a href="#">SEO</a><span>4</span></li>
+            <li><a href="#">Business Tips</a><span>5</span></li>
+            <li><a href="#">WordPress</a><span>3</span></li>
+            <li><a href="#">E-commerce</a><span>2</span></li>
+            <li><a href="#">Digital Marketing</a><span>4</span></li>
+          </ul>
+        </div>
+
+        <div class="sidebar-widget reveal up">
+          <h6>Recent Posts</h6>
+          <div class="recent-post"><img src="https://picsum.photos/seed/worknova-blog1/120/120" alt="Website design trends"><div><h6><a href="blog/website-design-trends-2026.html">Top Website Design Trends for 2026</a></h6><small>July 8, 2026</small></div></div>
+          <div class="recent-post"><img src="https://picsum.photos/seed/worknova-blog2/120/120" alt="SEO tips"><div><h6><a href="blog/seo-tips-for-nigerian-businesses.html">5 SEO Tips Every Nigerian Business Should Know</a></h6><small>July 2, 2026</small></div></div>
+          <div class="recent-post"><img src="https://picsum.photos/seed/worknova-blog3/120/120" alt="WordPress vs custom development"><div><h6><a href="blog/wordpress-vs-custom-development.html">WordPress vs Custom Development: Which Is Right for You?</a></h6><small>June 24, 2026</small></div></div>
+        </div>
+
+        <div class="sidebar-widget reveal up">
+          <h6>Popular Tags</h6>
+          <div class="tag-cloud">
+            <a href="#">Web Design</a><a href="#">SEO</a><a href="#">Branding</a><a href="#">E-commerce</a><a href="#">WordPress</a><a href="#">Hosting</a><a href="#">UI/UX</a><a href="#">Marketing</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-sm bg-light-gray">
+  <div class="container-boxed">
+    <div class="cta-banner reveal scale">
+      <h2>Ready to Grow Your Business Online?</h2>
+      <p>Let's design a website that reflects your brand and turns visitors into loyal customers.</p>
+      <a href="contact.html" class="btn btn-white-brand btn-ripple">Let's Build Your Website <i class="fa-solid fa-arrow-right ms-1"></i></a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container-boxed">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <a class="brand-logo mb-3" href="index.html"><span class="logo-mark">W</span><span class="logo-text">Worknova<span> Consults</span></span></a>
+        <p class="about-text">Creating digital experiences that grow businesses. We design and build premium, high-performing websites for organizations across Nigeria.</p>
+        <div class="social-icons">
+          <a href="https://facebook.com/worknovaconsults" aria-label="Facebook" target="_blank" rel="noopener"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://twitter.com/worknovaconsults" aria-label="Twitter / X" target="_blank" rel="noopener"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="https://instagram.com/worknovaconsults" aria-label="Instagram" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://linkedin.com/company/worknovaconsults" aria-label="LinkedIn" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-4 col-6">
+        <h6>Quick Links</h6>
+        <ul class="footer-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-4 col-6">
+        <h6>Services</h6>
+        <ul class="footer-links">
+          <li><a href="service-details/business-websites.html">Business Websites</a></li>
+          <li><a href="service-details/ecommerce-websites.html">E-commerce Websites</a></li>
+          <li><a href="service-details/wordpress-development.html">WordPress Development</a></li>
+          <li><a href="service-details/search-engine-optimization.html">SEO</a></li>
+          <li><a href="service-details/web-hosting.html">Web Hosting</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-4">
+        <h6>Contact Info</h6>
+        <ul class="footer-contact">
+          <li><i class="fa-solid fa-location-dot"></i> No. 46 Wetheral Road, Owerri, Imo State, Nigeria.</li>
+          <li><i class="fa-solid fa-phone"></i> +234 806 384 6000</li>
+          <li><i class="fa-solid fa-envelope"></i> codedfx1@gmail.com</li>
+        </ul>
+        <h6 class="mt-4">Newsletter</h6>
+        <form class="newsletter-form" action="#" method="post">
+          <input type="email" required placeholder="Your email address">
+          <button type="submit">Join</button>
+        </form>
+        <small class="newsletter-note text-success" style="display:none;"></small>
+      </div>
+    </div>
+    <div class="footer-bottom d-flex flex-wrap justify-content-between align-items-center gap-2">
+      <p class="mb-0">&copy; <span class="current-year">2026</span> Worknova Consults Ltd. All Rights Reserved.</p>
+      <div class="d-flex gap-3">
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms-of-service.html">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  var WORKNOVA_POSTS = [
+    { title: "Top Website Design Trends for 2026", cat: "Web Design", date: "July 8, 2026", author: "Worknova Team", excerpt: "From glassmorphism to bold typography, discover the design trends shaping the best websites this year.", slug: "website-design-trends-2026", seed: "blog1" },
+    { title: "5 SEO Tips Every Nigerian Business Should Know", cat: "SEO", date: "July 2, 2026", author: "Worknova Team", excerpt: "Simple, practical SEO strategies to help your website rank higher on Google and attract more customers.", slug: "seo-tips-for-nigerian-businesses", seed: "blog2" },
+    { title: "WordPress vs Custom Development: Which Is Right for You?", cat: "WordPress", date: "June 24, 2026", author: "Worknova Team", excerpt: "We break down the pros and cons of WordPress and custom-built websites to help you choose confidently.", slug: "wordpress-vs-custom-development", seed: "blog3" },
+    { title: "How to Choose the Right Web Hosting for Your Business", cat: "Business Tips", date: "June 15, 2026", author: "Worknova Team", excerpt: "Not all hosting is equal. Here's what to look for when choosing a hosting provider for your website.", slug: "choosing-the-right-web-hosting", seed: "blog4" },
+    { title: "E-commerce Essentials: What Your Online Store Needs to Succeed", cat: "E-commerce", date: "June 5, 2026", author: "Worknova Team", excerpt: "The must-have features every e-commerce website needs to convert visitors into paying customers.", slug: "ecommerce-essentials", seed: "blog5" },
+    { title: "Why Every Nigerian Business Needs a Professional Website in 2026", cat: "Business Tips", date: "July 10, 2026", author: "Worknova Team", excerpt: "A professional website is the foundation of credibility, customer trust and business growth.", slug: "why-every-business-needs-a-website", seed: "blog-featured" }
+  ];
+
+  (function () {
+    var grid = document.getElementById('blogGrid');
+    var pagination = document.getElementById('blogPagination');
+    var perPage = 4;
+    var currentPage = 1;
+    var filtered = WORKNOVA_POSTS.slice().reverse();
+
+    function render() {
+      var start = (currentPage - 1) * perPage;
+      var pageItems = filtered.slice(start, start + perPage);
+      var html = '';
+      pageItems.forEach(function (p, i) {
+        html += '<div class="col-md-6 reveal up" data-delay="' + ((i % 2) + 1) + '">' +
+          '<div class="blog-card">' +
+            '<a href="blog/' + p.slug + '.html"><img src="https://picsum.photos/seed/worknova-' + p.seed + '/500/320" alt="' + p.title + '" loading="lazy"></a>' +
+            '<div class="blog-body">' +
+              '<div class="blog-meta"><span><i class="fa-regular fa-calendar"></i> ' + p.date + '</span><span><i class="fa-regular fa-user"></i> ' + p.author + '</span></div>' +
+              '<h5><a href="blog/' + p.slug + '.html">' + p.title + '</a></h5>' +
+              '<p>' + p.excerpt + '</p>' +
+              '<a href="blog/' + p.slug + '.html" class="service-link">Read More <i class="fa-solid fa-arrow-right"></i></a>' +
+            '</div>' +
+          '</div></div>';
+      });
+      grid.innerHTML = html || '<p class="text-muted">No articles found.</p>';
+
+      var totalPages = Math.max(1, Math.ceil(filtered.length / perPage));
+      var pHtml = '';
+      pHtml += '<li class="page-item' + (currentPage === 1 ? ' disabled' : '') + '"><a class="page-link" href="#" data-page="' + (currentPage - 1) + '"><i class="fa-solid fa-chevron-left"></i></a></li>';
+      for (var i = 1; i <= totalPages; i++) {
+        pHtml += '<li class="page-item' + (i === currentPage ? ' active' : '') + '"><a class="page-link" href="#" data-page="' + i + '">' + i + '</a></li>';
+      }
+      pHtml += '<li class="page-item' + (currentPage === totalPages ? ' disabled' : '') + '"><a class="page-link" href="#" data-page="' + (currentPage + 1) + '"><i class="fa-solid fa-chevron-right"></i></a></li>';
+      pagination.innerHTML = pHtml;
+    }
+
+    pagination.addEventListener('click', function (e) {
+      var link = e.target.closest('.page-link');
+      if (!link) return;
+      e.preventDefault();
+      var page = parseInt(link.getAttribute('data-page'), 10);
+      var totalPages = Math.max(1, Math.ceil(filtered.length / perPage));
+      if (page < 1 || page > totalPages) return;
+      currentPage = page;
+      render();
+      window.scrollTo({ top: document.getElementById('blogGrid').offsetTop - 120, behavior: 'smooth' });
+    });
+
+    var searchInput = document.getElementById('blogSearchInput');
+    searchInput.addEventListener('input', function () {
+      var term = searchInput.value.trim().toLowerCase();
+      filtered = WORKNOVA_POSTS.slice().reverse().filter(function (p) {
+        return (p.title + p.excerpt + p.cat).toLowerCase().indexOf(term) !== -1;
+      });
+      currentPage = 1;
+      render();
+    });
+
+    render();
+  })();
+</script>
+<script src="js/script.js"></script>
+</body>
+</html>

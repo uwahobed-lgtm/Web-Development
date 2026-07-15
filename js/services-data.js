@@ -1,0 +1,27 @@
+/* Worknova Consults Ltd — Services dataset used by services.html grid */
+var WORKNOVA_SERVICES = [
+  { slug: "professional-website-design", title: "Professional Website Design", icon: "fa-pen-ruler", shortDesc: "Custom, high-quality website design tailored to your brand and goals." },
+  { slug: "business-websites", title: "Business Websites", icon: "fa-briefcase", shortDesc: "Professional websites that establish credibility and attract new customers." },
+  { slug: "corporate-websites", title: "Corporate Websites", icon: "fa-building", shortDesc: "Polished, enterprise-grade websites for established organizations." },
+  { slug: "ecommerce-websites", title: "E-commerce Websites", icon: "fa-cart-shopping", shortDesc: "Secure, conversion-optimized online stores that sell around the clock." },
+  { slug: "school-websites", title: "School Websites", icon: "fa-graduation-cap", shortDesc: "Engaging websites that showcase academic institutions and admissions." },
+  { slug: "church-websites", title: "Church Websites", icon: "fa-place-of-worship", shortDesc: "Warm, inspiring websites that connect congregations and communities." },
+  { slug: "hotel-websites", title: "Hotel Websites", icon: "fa-hotel", shortDesc: "Stunning booking-ready websites that showcase rooms and amenities." },
+  { slug: "hospital-websites", title: "Hospital Websites", icon: "fa-hospital", shortDesc: "Trustworthy, accessible websites for clinics and healthcare providers." },
+  { slug: "ngo-websites", title: "NGO Websites", icon: "fa-hands-holding-child", shortDesc: "Purpose-driven websites that tell your story and drive donations." },
+  { slug: "landing-pages", title: "Landing Pages", icon: "fa-rocket", shortDesc: "High-converting landing pages built for campaigns and product launches." },
+  { slug: "portfolio-websites", title: "Portfolio Websites", icon: "fa-images", shortDesc: "Elegant portfolio websites that showcase your work beautifully." },
+  { slug: "real-estate-websites", title: "Real Estate Websites", icon: "fa-house", shortDesc: "Property listing websites with search, filters and inquiry forms." },
+  { slug: "membership-websites", title: "Membership Websites", icon: "fa-id-card", shortDesc: "Secure membership portals with login, subscriptions and gated content." },
+  { slug: "learning-management-systems", title: "Learning Management Systems", icon: "fa-chalkboard-user", shortDesc: "Custom LMS platforms for online courses, quizzes and certifications." },
+  { slug: "wordpress-development", title: "WordPress Development", icon: "fa-wordpress", shortDesc: "Custom WordPress websites that are easy to manage and update." },
+  { slug: "website-redesign", title: "Website Redesign", icon: "fa-arrows-rotate", shortDesc: "Transform an outdated website into a modern, high-performing asset." },
+  { slug: "website-maintenance", title: "Website Maintenance", icon: "fa-screwdriver-wrench", shortDesc: "Ongoing updates, backups and monitoring to keep your site running smoothly." },
+  { slug: "website-speed-optimization", title: "Website Speed Optimization", icon: "fa-gauge-high", shortDesc: "Faster load times for a better user experience and higher rankings." },
+  { slug: "search-engine-optimization", title: "Search Engine Optimization (SEO)", icon: "fa-magnifying-glass-chart", shortDesc: "On-page and technical SEO that helps your website rank higher." },
+  { slug: "web-hosting", title: "Web Hosting", icon: "fa-server", shortDesc: "Reliable, secure and fast hosting solutions for your website." },
+  { slug: "domain-registration", title: "Domain Registration", icon: "fa-globe", shortDesc: "Simple domain name registration and management for your business." },
+  { slug: "ssl-installation", title: "SSL Installation", icon: "fa-lock", shortDesc: "Secure your website and build trust with a properly installed SSL certificate." },
+  { slug: "website-migration", title: "Website Migration", icon: "fa-cloud-arrow-up", shortDesc: "Seamless migration of your website to a new host or platform." },
+  { slug: "technical-support", title: "Technical Support", icon: "fa-headset", shortDesc: "Responsive technical support whenever you need help with your website." }
+];
