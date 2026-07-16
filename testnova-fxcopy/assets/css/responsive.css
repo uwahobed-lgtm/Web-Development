@@ -1,0 +1,34 @@
+/* ==========================================================================
+   Testnova FxCopy — Responsive Overrides
+   ========================================================================== */
+
+@media (max-width: 991px) {
+  .section-pad { padding: 60px 0; }
+  .roadmap-grid { grid-template-columns: repeat(2, 1fr); }
+  .roadmap-grid .roadmap-step:not(:nth-child(4n))::after { display: none; }
+  .roadmap-grid .roadmap-step:nth-child(2n):not(:last-child)::after { display: none; }
+  .hero-section { padding: 60px 0 40px; text-align: center; }
+  .hero-section .lead { margin-left: auto; margin-right: auto; }
+  .hero-badges { justify-content: center; }
+  .hero-disclaimer { margin-left: auto; margin-right: auto; }
+  .promo-slide { min-height: 380px; text-align: center; }
+  .promo-slide p { margin-left: auto; margin-right: auto; }
+}
+
+@media (max-width: 767px) {
+  .roadmap-grid { grid-template-columns: 1fr 1fr; }
+  .promo-slide { min-height: 460px; padding: 30px 0; }
+  .newsletter-box { padding: 34px 22px; }
+  .contact-info-card { padding: 26px; }
+  .site-footer { padding: 50px 0 0; text-align: center; }
+  .social-icons { justify-content: center; display: flex; }
+  #backToTop { width: 40px; height: 40px; bottom: 16px; right: 16px; }
+}
+
+@media (max-width: 575px) {
+  .roadmap-grid { grid-template-columns: 1fr; }
+  .roadmap-grid .roadmap-step::after { display: none !important; }
+  .section-title { font-size: 1.6rem; }
+  .hero-stat .num { font-size: 1.6rem; }
+  .plan-card, .feature-card { padding: 24px 20px; }
+}
